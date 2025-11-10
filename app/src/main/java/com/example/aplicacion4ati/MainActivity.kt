@@ -32,8 +32,10 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
+
+    // Cambio realizado por Mane: Se modificó el texto para mostrar un saludo más descriptivo.
     Text(
-        text = "Hello $name!",
+        text = "Bienvenido $name a la Aplicación!",
         modifier = modifier
     )
 }
